@@ -1,12 +1,22 @@
 # TL;DR
-* The compiler is the tool that processes your high level code, and converts it into something your computer understands.
+* The compiler is the tool that processes your high level code, and converts it into something your can run.
 * The output of the compiler is *specific* to your computer configuration. 
 * Make uses the `Makefile` config to compile code.
 
 ***
 
 ## Compilation process
+1. Preprocessor
+> * Substitudes Macros
+> * Checks for syntax errors
+1. Compiler 
+High level code -> assembly
+1. Assembler
+Assembler -> executables as .o (Object) files
+1. Linker
+Joins .o files -> binary
 
+https://youtu.be/2YfM-HxQd_8?si=ryGwmjAWzMQH8CRr
 
 ***
 ### Linker 
@@ -20,17 +30,17 @@ The collecting and combining various pieces of code and data into a single file 
 > The linker’s job is to take all the object files that make up a program and put them together. The linker must know exactly what the memory layout of your device is so it can fit the program into memory. It’s also responsible for connecting external symbols in one file with their actual definitions in another. This process is called linking symbols.
 
 
-#### Hows does this relates to libraries?
+#### How does this relates to libraries?
 
 > A library is a collection of object (.o) files in an archive format. 
 
-So basically the linker indicates how 
+So basically the linker indicates how the assembly files should be combined to create the final executable.
 
 The linker uses the LinkerScript.ld, where it is specified the system memory. 
 This script contains where the Flash and RAM start, and how long are they.
 
 * The map file tells you where the functions in your code are stored in memory
-* The firmware file `startup_stm32fxx.s` (an assembly language file) contains the code that defines the ISR 
+* The firmware file `startup_stm32fxx.s` (an assembly language file) contains the code that defines the ISR and specifications for other memory segments.
 
 | Section name | What is it for |
 | ------------ | -------------- |
