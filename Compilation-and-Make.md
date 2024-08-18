@@ -3,8 +3,12 @@
 * The output of the compiler is *specific* to your computer configuration. 
 * Make uses the `Makefile` config to compile code.
 
+***
+
 ## Compilation process
 
+
+***
 ### Linker 
 
 ![ExksMzwWYAUvDyl](https://github.com/user-attachments/assets/6a7657ad-9be0-4e93-807d-6c3b3a24ff10)
@@ -12,9 +16,32 @@
 #### Whats linking?
 The collecting and combining various pieces of code and data into a single file that can be loaded (copied) into memory and executed.
 [Carnegie Mellon](http://csapp.cs.cmu.edu/2e/ch7-preview.pdf)
-* The map file tells you where the functions in your code are stored in memory
-"""The linker’s job is to take all the object files that make up a program and put them together. The linker must know exactly what the memory layout of your device is so it can fit the program into memory. It’s also responsible for connecting external symbols in one file with their actual definitions in another. This process is called linking symbols."""
 
+> The linker’s job is to take all the object files that make up a program and put them together. The linker must know exactly what the memory layout of your device is so it can fit the program into memory. It’s also responsible for connecting external symbols in one file with their actual definitions in another. This process is called linking symbols.
+
+
+#### Hows does this relates to libraries?
+
+> A library is a collection of object (.o) files in an archive format. 
+
+So basically the linker indicates how 
+
+The linker uses the LinkerScript.ld, where it is specified the system memory. 
+This script contains where the Flash and RAM start, and how long are they.
+
+* The map file tells you where the functions in your code are stored in memory
+* The firmware file `startup_stm32fxx.s` (an assembly language file) contains the code that defines the ISR 
+
+| Section name | What is it for |
+| ------------ | -------------- |
+| text.<name> | Read-only data and code|
+| rodata | Read-only data |
+| data | Initialized data |
+| bss | Data initialized to zero |
+| COMMON | Uninitialized data | 
+| .isr_vector | Interrupt and reset handlers that must go in a specific place |
+
+***
 ## Computer arch
 
 ## Cross compilation
