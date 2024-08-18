@@ -56,23 +56,46 @@ This script contains where the Flash and RAM start, and how long are they.
 ## Computer arch
 
 Refers to how your computer components share and process data.
+
+![3-s2 0-B9780124158221000027-f02-01-9780124158221](https://github.com/user-attachments/assets/9ab66de6-5097-4bc2-ad05-6631f4b757d0)
+
+
 ### Instruction set
 
-#### CISC
-Stands for Complete Instruction set
+| **CISC** | **RISC** | **RISC V** |
+| -------- | -------- | ---------- |
+| *Complete Instruction Set Computer* | *Reduced Instruction Set Computer* | *Open Source* |
+| Complete set of instructions, can take more than 1 cycle | Single instruction per cycle | *Open Source* |
+| Optimization is based on hardware | Optimization is software based | *Open Source* |
+| Utilizes micro-transactions | Compiler manages the operations | *Open Source* |
+| Variable instruction encoding | Fixed encoding | *Open Source* |
+| Easily manages complex addresses | Needs help when a complex address is asserted | *Open Source* |
+| High throughput | Pipelines instructions | *Open Source* |
+| AMD and Intel? | ARM owned | *Open Source* |
 
-#### RISC
-Reduced Instruction set 
-#### RISK V
-New open source instruction set
 
 ### Bus of data
 #### Von Neumann
 
-#### Hardward
+Used on microprocessors. What your probably using 😀 .
+
+The CPU is made out of ALU, Registes, Control Unit and a memory unit.
+The CPU communicates with all the components through a single bus, which can cause bandwidth limitations.
+
+#### Hardvard
+
+Used on `microcontrolles/mcus`. Like an Arduino.
+
+Has different busses for reading data memory and program memory. Effectively reducing the CPU terminals to access info. 
 
 ### Word size
-Until recently, most computers just had x86 (compatible with x64 and x32 applications). However, embedded applications have always varied on this characteristic. There exist 8, 16, 32 and 64 bit processors. However, the trend seems to support the Arm's 64 bit for 
+
+![Difference-Between-8-bit-16-bit-and-32-bit-Microcontrollers](https://github.com/user-attachments/assets/0732126b-2ae8-41c1-8e07-36f5ac6e0788)
+
+Refers to the number of bits your CPU can process at a time. This directly affects the size of your variables, and how many CPU cycles takes to process them. 
+
+Until the recent introduction of ARM CPUs, most computers just had x86 (compatible with x64 and x32 applications). 
+On the other hand, embedded applications have always varied on this characteristic. There exist 8, 16, 32 and 64 bit processors, mainly because of cost and size restrains. However, the trend seems to support the Arm's 32 and 64 bit for the long run.
 
 ## Cross compilation
 
