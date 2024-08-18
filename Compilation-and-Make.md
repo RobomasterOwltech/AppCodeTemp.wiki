@@ -1,25 +1,38 @@
-# Compilers and Make guide
-
-## TL;DR
+# TL;DR
 * The compiler is the tool that processes your high level code, and converts it into something your computer understands.
 * The output of the compiler is *specific* to your computer configuration. 
 * Make uses the `Makefile` config to compile code.
 
 ## Compilation process
 
+### Linker 
+
+![ExksMzwWYAUvDyl](https://github.com/user-attachments/assets/6a7657ad-9be0-4e93-807d-6c3b3a24ff10)
+
+#### Whats linking?
+The collecting and combining various pieces of code and data into a single file that can be loaded (copied) into memory and executed.
+[Carnegie Mellon](http://csapp.cs.cmu.edu/2e/ch7-preview.pdf)
+* The map file tells you where the functions in your code are stored in memory
+"""The linker’s job is to take all the object files that make up a program and put them together. The linker must know exactly what the memory layout of your device is so it can fit the program into memory. It’s also responsible for connecting external symbols in one file with their actual definitions in another. This process is called linking symbols."""
+
 ## Computer arch
 
 ## Cross compilation
+Cross-compilation: The process of compiling for a different platform that the one that is being built in.
+   1. Build system: Where code is (usually written) and built. 
+   2. Host system: Where code is executed.
 
-## Using make 
+
+
+# Using make 
 ***
-Sources on where to learn more:
+# Sources on where to learn more:
 * [The GNU Make Book](https://learning.oreilly.com/library/view/-/9781457189883/). By John Graham-Cumming.
 * [Bare Metal C](https://learning.oreilly.com/library/view/bare-metal-c/9781098130268/). By Steve Oualline.
 * [Embedded Systems Object-Oriented Programming in C and C++](https://learning.oreilly.com/videos/-/9781800563148/). By Bohobiom Incorporated Ltd.
 ***
 
-## CMake Basic steps:
+# CMake Basic steps:
 1. Create a subdirectory with the name you'll identify the program.
 2. Create a *CMakeLists.txt* file whithin the subdirectory.
 3. On the document, add the following lines:
