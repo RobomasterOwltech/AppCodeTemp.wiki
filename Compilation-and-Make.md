@@ -1,8 +1,25 @@
-# CMake guide
+# Compilers and Make guide
 
-In order for the following commands to run, you'll need to be on the project folder. 
+## TL;DR
+* The compiler is the tool that processes your high level code, and converts it into something your computer understands.
+* The output of the compiler is *specific* to your computer configuration. 
+* Make uses the `Makefile` config to compile code.
 
-## Basic steps:
+## Compilation process
+
+## Computer arch
+
+## Cross compilation
+
+## Using make 
+***
+Sources on where to learn more:
+* [The GNU Make Book](https://learning.oreilly.com/library/view/-/9781457189883/). By John Graham-Cumming.
+* [Bare Metal C](https://learning.oreilly.com/library/view/bare-metal-c/9781098130268/). By Steve Oualline.
+* [Embedded Systems Object-Oriented Programming in C and C++](https://learning.oreilly.com/videos/-/9781800563148/). By Bohobiom Incorporated Ltd.
+***
+
+## CMake Basic steps:
 1. Create a subdirectory with the name you'll identify the program.
 2. Create a *CMakeLists.txt* file whithin the subdirectory.
 3. On the document, add the following lines:
