@@ -2,6 +2,7 @@
 * The compiler is the tool that processes your high level code, and converts it into something your can run.
 * The output of the compiler is *specific* to your computer configuration. 
 * Make uses the `Makefile` config to compile code.
+![meme8_No-compilation](https://github.com/user-attachments/assets/387df25e-1260-47b0-bb37-abf806b8daf6)
 
 ***
 
@@ -74,14 +75,25 @@ New open source instruction set
 Until recently, most computers just had x86 (compatible with x64 and x32 applications). However, embedded applications have always varied on this characteristic. There exist 8, 16, 32 and 64 bit processors. However, the trend seems to support the Arm's 64 bit for 
 
 ## Cross compilation
+
+![EEgot3pXsAAQyro](https://github.com/user-attachments/assets/e37aef51-4cd0-44fe-b0e3-faf8bdc09365)
+
 Cross-compilation: The process of compiling for a different platform that the one that is being built in.
    1. Build system: Where code is (usually written) and built. 
    2. Host system: Where code is executed.
 
-All these complex
 
+***
+Remember, we learn to understand the memes
 
+![dshevrhz58w41](https://github.com/user-attachments/assets/86c4d51f-98b7-4b8e-bb20-5890a49ef629)
+![EiKXnHSWsAIBlGJ](https://github.com/user-attachments/assets/96325c2f-787e-4f8a-8805-78b5819703c4)
+
+***
 # Using make 
+
+![2fanb9](https://github.com/user-attachments/assets/b1215c5f-8395-4ab6-8c93-b37f2b1ab4d1)
+
 ***
 # Sources on where to learn more:
 * [The GNU Make Book](https://learning.oreilly.com/library/view/-/9781457189883/). By John Graham-Cumming.
