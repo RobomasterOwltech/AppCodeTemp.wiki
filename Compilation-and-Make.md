@@ -54,11 +54,31 @@ This script contains where the Flash and RAM start, and how long are they.
 ***
 ## Computer arch
 
+Refers to how your computer components share and process data.
+### Instruction set
+
+#### CISC
+Stands for Complete Instruction set
+
+#### RISC
+Reduced Instruction set 
+#### RISK V
+New open source instruction set
+
+### Bus of data
+#### Von Neumann
+
+#### Hardward
+
+### Word size
+Until recently, most computers just had x86 (compatible with x64 and x32 applications). However, embedded applications have always varied on this characteristic. There exist 8, 16, 32 and 64 bit processors. However, the trend seems to support the Arm's 64 bit for 
+
 ## Cross compilation
 Cross-compilation: The process of compiling for a different platform that the one that is being built in.
    1. Build system: Where code is (usually written) and built. 
    2. Host system: Where code is executed.
 
+All these complex
 
 
 # Using make 
