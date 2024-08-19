@@ -122,11 +122,13 @@ Remember, we learn to understand the memes
 * [The GNU Make Book](https://learning.oreilly.com/library/view/-/9781457189883/). By John Graham-Cumming.
 * [Bare Metal C](https://learning.oreilly.com/library/view/bare-metal-c/9781098130268/). By Steve Oualline.
 * [Embedded Systems Object-Oriented Programming in C and C++](https://learning.oreilly.com/videos/-/9781800563148/). By Bohobiom Incorporated Ltd.
+* [STM32 makefile examples](https://stm32-base.org/cheatsheets/makefile-options)
+* [Example from workshop](https://github.com/ethanhuanginst/STM32CubeIDE-Workshop-2019/blob/master/hands-on/02_stm32_hp141_lcd/Makefile)
 ***
 
 # CMake Basic steps:
-1. Create a subdirectory with the name you'll identify the program.
-2. Create a *CMakeLists.txt* file whithin the subdirectory.
+1. Create a sub directory with the name you'll identify the program.
+2. Create a *CMakeLists.txt* file whiting the sub directory.
 3. On the document, add the following lines:
    1. cmake_minimum_required(VERSION 3.5.1)
    2. project(hello)
@@ -148,4 +150,5 @@ Remember, we learn to understand the memes
    1. make
 
 Comments: 
-    The suggested way to cross compile code is by using [toolchains](https://cmake.org/cmake/help/v3.6/manual/cmake-toolchains.7.html). These predefine the necesarry rules needed for the platform.
+    The suggested way to cross compile code is by using [toolchains](https://cmake.org/cmake/help/v3.6/manual/cmake-toolchains.7.html). These pre-define the necessary rules needed for the platform.
+
