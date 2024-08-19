@@ -10,6 +10,7 @@
 # Steps:
 1. Compile the project
 > cd AppCodeTemp
+
 > make all
 2. Investigate where the Flash starts for your board
 > It usually is 0x08000000
