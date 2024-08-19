@@ -12,11 +12,13 @@
     * You can guide yourself by the images:
     * Open Keil IDE
     * Select Family Installer. As shown in the image
-    * ![Open family installer](imgEmbSys/cap1.png) 
+    * ![Open family installer](https://github.com/user-attachments/assets/425e2fb9-c914-4afb-ad29-90e0145647b4)
+
     * The following window will pop-up 
-    * ![Family installer main screen](imgEmbSys/cap2.png) 
+    * ![Family installer main screen](https://github.com/user-attachments/assets/0ac3cf5e-4361-4dae-9ade-7b78cee422e0)
+
     * Look for your device's family on the search bar and download all the packages from "device specific"
-    * ![Select packages](imgEmbSys/cap3_LI.jpg) 
+    * ![Select packages](https://github.com/user-attachments/assets/c0868d28-b085-49e8-acf6-6461fd41e9eb)
 
 1. The following steps vary depending on whether you have the [uKeil Pro version](UploadCode_Pro_uKeil.md) or [not](UpdloadCode_ARMToolChain.md).
 ***
