@@ -71,7 +71,7 @@ str.member2 = value2;
 
 str.member3 = value3;`
 
-###Initialization using Initializer List
+### Initialization using Initializer List
 `struct structure_name str = { value1, value2, value3 };`
 
 ## typedef
