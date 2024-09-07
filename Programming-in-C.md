@@ -3,19 +3,35 @@
 > We can organize eight bits into a single number, but these bits can also represent eight different things. For example, they can be wired to eight different LED lights. In fact, when you place values in special memory locations called memory-mapped I/O registers, these values turn on or off I/O pins. Since there are eight bits to the register’s byte, a single register can control eight LEDs. (Or, in our case, one LED and seven pins on which we can add more LEDs.)
 
 ## Operators
-
+This operators allow you to manipulate how each bit of your variable behaves. 
 ### AND &
+| Option | B8 | B7 | B6 | B5 | B4 | B3 | B2 | B1 | B0 |
+| ------ | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Var_A | 1 | 1 | 0 |0 | 0 |0 | 0 | 1 | 0 |
+| Var_B | 1 | 0 | 0 |1 | 0 |0 | 0 | 1 | 0 |
+| Reslt | 1 | 0 | 0 |0 | 0 |0 | 0 | 1 | 0 |
+
 
 ### OR |
 
+| Option | B8 | B7 | B6 | B5 | B4 | B3 | B2 | B1 | B0 |
+| ------ | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Var_A | 1 | 1 | 0 |0 | 0 |0 | 0 | 1 | 0 |
+| Var_B | 1 | 0 | 0 |1 | 0 |0 | 0 | 1 | 0 |
+| Reslt | 1 | 1 | 0 |1 | 0 |0 | 0 | 1 | 0 |
+
 ### XOR ^
+| Option | B8 | B7 | B6 | B5 | B4 | B3 | B2 | B1 | B0 |
+| ------ | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Var_A | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 1 | 0 |
+| Var_B | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 1 | 0 |
+| Reslt | 0 | 1 | 0 | 1 | 0 | 0 | 0 |0 | 0 |
 
 ### NOT ~
-
-## Shifting
-
-
-
+| Option | B8 | B7 | B6 | B5 | B4 | B3 | B2 | B1 | B0 |
+| ------ | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Var_A | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 1 | 0 |
+| Reslt | 0 | 0 | 1 | 1 | 1 | 1 | 1 | 0 | 1 |
 
 ***
 
