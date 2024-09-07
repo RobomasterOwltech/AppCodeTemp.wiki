@@ -71,6 +71,7 @@ The declaration of pointers follows this syntax:
 
 ![image](https://github.com/user-attachments/assets/8fc5b350-3989-4305-858f-168c1f8847e0)
 
+***
 # Structs
 Structures are a way to group several related variables into one place. Each variable in the structure is known as a member of the structure.
 ![image](https://github.com/user-attachments/assets/2dc56e02-6736-4922-8bf2-20fee5a55823)
@@ -101,13 +102,10 @@ strcuture_name.member2;`
 struct Point p = {0}; // Both x and y are initialized to 0`
 
 ### Initialization using Assignment Operator
-`struct structure_name str;
-
-str.member1 = value1;
-
-str.member2 = value2;
-
-str.member3 = value3;`
+> struct structure_name str;
+> str.member1 = value1;
+> str.member2 = value2;
+> str.member3 = value3;
 
 ### Initialization using Initializer List
 `struct structure_name str = { value1, value2, value3 };`
@@ -120,6 +118,8 @@ The typedef keyword is used to define an alias for the already existing datatype
 # Struct vs Union
 A union is a user-defined type in which all members share the same memory location. This definition means that at any given time, a union can contain no more than one object from its list of members. 
 ![image](https://github.com/user-attachments/assets/fa637098-8571-4766-a7c9-2762a3f16d99)
+
+***
 
 # Enum
 An enumeration consists of a set of named integer constants. An enumeration type declaration gives the name of the (optional) enumeration tag. And, it defines the set of named integer identifiers (called the enumeration set, enumerator constants, enumerators, or members). A variable of the enumeration type stores one of the values of the enumeration set defined by that type.
