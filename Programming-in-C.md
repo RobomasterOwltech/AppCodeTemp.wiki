@@ -42,6 +42,7 @@ Variables: locations in the computer's memory which can be accessed by their ide
 For a C++ program, the memory of a computer is like a succession of memory cells, each one byte in size, and each with a unique address. These single-byte memory cells are ordered in a way that allows data representations larger than one byte to occupy memory cells that have consecutive addresses.
 
 When a variable is declared, the memory needed to store its value is assigned a specific location in memory (its memory address). Generally, C++ programs do not actively decide the exact memory addresses where its variables are stored.
+
 ![image](https://github.com/user-attachments/assets/d919c93a-8559-48ce-80a1-66aaf57b98ab)
 
 
