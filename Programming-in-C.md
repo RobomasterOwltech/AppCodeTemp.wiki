@@ -83,4 +83,11 @@ The typedef keyword is used to define an alias for the already existing datatype
 A union is a user-defined type in which all members share the same memory location. This definition means that at any given time, a union can contain no more than one object from its list of members. 
 ![image](https://github.com/user-attachments/assets/fa637098-8571-4766-a7c9-2762a3f16d99)
 
+# Enum
+An enumeration consists of a set of named integer constants. An enumeration type declaration gives the name of the (optional) enumeration tag. And, it defines the set of named integer identifiers (called the enumeration set, enumerator constants, enumerators, or members). A variable of the enumeration type stores one of the values of the enumeration set defined by that type.
+
+![image](https://github.com/user-attachments/assets/bc08b801-1032-47f1-a7d5-03fc7d419695)
+
+
+
 
