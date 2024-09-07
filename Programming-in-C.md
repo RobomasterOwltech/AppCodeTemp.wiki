@@ -1,3 +1,25 @@
+# Bitwise operators
+
+> We can organize eight bits into a single number, but these bits can also represent eight different things. For example, they can be wired to eight different LED lights. In fact, when you place values in special memory locations called memory-mapped I/O registers, these values turn on or off I/O pins. Since there are eight bits to the register’s byte, a single register can control eight LEDs. (Or, in our case, one LED and seven pins on which we can add more LEDs.)
+
+## Operators
+
+### AND &
+
+### OR |
+
+### XOR ^
+
+### NOT ~
+
+## Shifting
+
+
+
+
+***
+
+
 # Pointers
 Variables: locations in the computer's memory which can be accessed by their identifier (their name). This way, the program does not need to care about the physical address of the data in memory
 
