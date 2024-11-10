@@ -4,6 +4,7 @@ Checkout [Computerphile video](https://www.youtube.com/watch?v=54BrU82ANww) as a
 ## Key-points
 * Interruptions are raised from hardware. So sometimes you'll see them listed as a peripheral 
 * Stop main code execution 
+* Are kinda like functions, but don't have arguments, nor return value 
 * Lower values mean highest priority (0 is the MOST important)
 * The interrupt values for some peripherals are usually predefined by the manufacturer. Check the interrupt table, and the vector table. 
 
