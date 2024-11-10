@@ -1,3 +1,13 @@
+# Firstly, what is an interrupt
+
+Checkout [Computerphile video](https://www.youtube.com/watch?v=54BrU82ANww) as an intro.
+## Table of concepts
+| Acrronym | Meaning | 
+| -------- | ------- |
+| ISR      |  |
+| IRQ      |  |
+| Handler  |  |
+
 # What are they 
 Are bridnges to pass trams of data from an iterruption to a task 
 [FreeRTOS Steam Buffers](https://www.freertos.org/Documentation/02-Kernel/02-Kernel-features/04-Stream-and-message-buffers/02-Stream-buffer-example)
