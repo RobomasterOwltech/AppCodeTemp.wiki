@@ -1,6 +1,10 @@
 # Firstly, what is an interrupt
 
 Checkout [Computerphile video](https://www.youtube.com/watch?v=54BrU82ANww) as an intro.
+## Key-points
+* Interruptions are raised from hardware
+* Stop main code execution 
+
 ## Table of concepts
 | Acrronym | Meaning | 
 | -------- | ------- |
