@@ -14,7 +14,7 @@ Checkout [Computerphile video](https://www.youtube.com/watch?v=54BrU82ANww) as a
 | ISR      | Interrupt Service Routine | The function called when the intrrupt triggers |
 | IRQ      |  |  |
 | Handler  |  |  |
-| - | Vector table | List that defines pointers to every possible ISR. | 
+| - | Vector table | List that defines pointers to every possible ISR. These are specified in the .s file in your project. | 
 
 
 # What are they 
