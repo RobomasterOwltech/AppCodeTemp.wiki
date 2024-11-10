@@ -2,7 +2,7 @@
 
 Checkout [Computerphile video](https://www.youtube.com/watch?v=54BrU82ANww) as an intro.
 ## Key-points
-* Interruptions are raised from hardware
+* Interruptions are raised from hardware. So sometimes you'll see them listed as a peripheral 
 * Stop main code execution 
 
 ## Table of concepts
