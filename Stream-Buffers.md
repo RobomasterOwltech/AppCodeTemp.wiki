@@ -4,13 +4,18 @@ Checkout [Computerphile video](https://www.youtube.com/watch?v=54BrU82ANww) as a
 ## Key-points
 * Interruptions are raised from hardware. So sometimes you'll see them listed as a peripheral 
 * Stop main code execution 
+* Lower values mean highest priority (0 is the MOST important)
+* The interrupt values for some peripherals are usually predefined by the manufacturer. Check the interrupt table, and the vector table. 
 
 ## Table of concepts
-| Acrronym | Meaning | 
-| -------- | ------- |
-| ISR      |  |
-| IRQ      |  |
-| Handler  |  |
+| Acrronym | Meaning | What it does |
+| -------- | ------- | ------------ |
+| NVIC     | Nested Vector Interrupt Controller | The special hardware that manages interrupts. Decides what the processor should do when triggered.  | 
+| ISR      | Interrupt Service Routine | The function called when the intrrupt triggers |
+| IRQ      |  |  |
+| Handler  |  |  |
+| - | Vector table | List that defines pointers to every possible ISR. | 
+
 
 # What are they 
 Are bridnges to pass trams of data from an iterruption to a task 
