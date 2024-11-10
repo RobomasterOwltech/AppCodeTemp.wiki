@@ -114,6 +114,28 @@ Remember, we learn to understand the memes
 
 ***
 # Using make 
+## Running for compile
+
+By default, make will build whats specified at first, this is the defacto target.
+
+    make
+
+If you wish to compile any other target, then do:
+
+    make targetName
+
+The syntax is like:
+
+```
+targetName: dependency1
+    compiler -flags [args...]
+```
+
+*Note:* Targets may also be defined as dependencies, thus calling a compilation chain
+
+**FYI:** Make can also execute bash commands, so that's why you'll sometimes see commands being used in the `Makefile`. 
+
+In fact the syntax, for declaring, using, and even storing [variables](https://www.gnu.org/savannah-checkouts/gnu/make/manual/make.html#Reading) is the same!
 
 ![2fanb9](https://github.com/user-attachments/assets/b1215c5f-8395-4ab6-8c93-b37f2b1ab4d1)
 
