@@ -10,6 +10,21 @@ The contents of this page were mostly taken from the chapter [Debugging Tools fo
 
 If you want to debug code, you **NEED** _.elf_ files
 
+# Segger VS ST-Link 
+
+One of the fun facts about STM-32 boards, is that they are comprised of two elements, the board, whith all your peripherals and MCU, and a ST-Link, that you normally use to program the board, tho, they are completely independent system, if you break your board in two, you might as well use the ST-Link somewhere else.
+
+<img width="361" alt="image" src="https://github.com/user-attachments/assets/ee77e068-af11-42d0-9aca-787a8079423d">
+
+## Few key points
+
+* J-Link is like Segger's ST-Link
+
+## ST-Link
+
+## Segger
+[Buy the Segger EDU](https://www.adafruit.com/product/3571)
+[Convert the on-board ST-Link to Segger probe.](https://www.segger.com/products/debug-probes/j-link/models/other-j-links/st-link-on-board/#getting-started-with-st-link-on-board)
 
 
 # Check the whole book: 
