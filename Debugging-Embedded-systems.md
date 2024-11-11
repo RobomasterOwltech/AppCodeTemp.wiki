@@ -24,8 +24,10 @@ One of the fun facts about STM-32 boards, is that they are comprised of two elem
 
 ## Segger
 [Buy the Segger EDU](https://www.adafruit.com/product/3571)
+
 [Convert the on-board ST-Link to Segger probe.](https://www.segger.com/products/debug-probes/j-link/models/other-j-links/st-link-on-board/#getting-started-with-st-link-on-board)
 
 
 # Check the whole book: 
+
 [Hands-On RTOS with Microcontrollers](https://learning.oreilly.com/library/view/hands-on-rtos-with/9781838826734/)
