@@ -24,6 +24,15 @@ Are bridnges to pass trams of data from an iterruption to a task
 
 Check the Drivers and ISR file in the [Hands on RTOS with microcontrollers](https://learning.oreilly.com/library/view/hands-on-rtos-with/9781838826734/)
 
+# How to set up a peripheral
+
+1. Configure the pins using AFIO (Alternate Function GPIO)
+1. Enable the peripheral Clock (RCC. Reset and Clock Control registers).
+> 1. __UART4_CLK_ENABLE()
+1. Configure the interrupts in the nested vector interrupt controller (NVIC)
+1. Configure the DMA.
+1. Configure the peripheral with the necessary settings, baud rate, parity, flow control, and so on. 
 
 ## Samples 
+
 [UART DMA ](https://github.com/PacktPublishing/Hands-On-RTOS-with-Microcontrollers/blob/master/Chapter_10/Src/mainUartDMAStreamBuffer.c)
