@@ -7,7 +7,7 @@ Checkout [Computerphile video](https://www.youtube.com/watch?v=54BrU82ANww) as a
 * Are kinda like functions, but don't have arguments, nor return value 
 * Lower values mean highest priority (0 is the MOST important)
 * The interrupt values for some peripherals are usually predefined by the manufacturer. Check the interrupt table, and the vector table. 
-
+* Most (but not all) peripherals on STM32 hardware will automatically clear interrupt flags when certain registers are read. It is important to ensure the interrupt is no longer pending—otherwise, the interrupt will fire continuously and you will always be executing the associated ISR!
 ## Table of concepts
 | Acrronym | Meaning | What it does |
 | -------- | ------- | ------------ |
