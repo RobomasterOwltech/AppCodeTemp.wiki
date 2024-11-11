@@ -7,6 +7,7 @@ Checkout [Computerphile video](https://www.youtube.com/watch?v=54BrU82ANww) as a
 * Are kinda like functions, but don't have arguments, nor return value 
 * Lower values mean highest priority (0 is the MOST important)
 * The interrupt values for some peripherals are usually predefined by the manufacturer. Check the interrupt table, and the vector table. 
+* Each *_IRQHandler instance in startup_stm32f767xx.s is used to map the function name to an address in the interrupt vector table. On ARM Cortex-M0+, -M3, -M4, and -M7 devices, this vector table can be relocated by an offset at runtime. See Further reading for some links to more information on these concepts.
 * Most (but not all) peripherals on STM32 hardware will automatically clear interrupt flags when certain registers are read. It is important to ensure the interrupt is no longer pending—otherwise, the interrupt will fire continuously and you will always be executing the associated ISR!
 * All ISRs share the same system stack; each task has a dedicated stack
 
