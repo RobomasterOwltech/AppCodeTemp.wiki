@@ -27,6 +27,11 @@ One of the fun facts about STM-32 boards, is that they are comprised of two elem
 
 [Convert the on-board ST-Link to Segger probe.](https://www.segger.com/products/debug-probes/j-link/models/other-j-links/st-link-on-board/#getting-started-with-st-link-on-board)
 
+### How to generate an .svd file 
+https://arm-software.github.io/CMSIS_5/SVD/html/svd_SVDConv_pg.html
+
+Probable link to stm32 f3 https://github.com/STMicroelectronics/STM32CubeF3/tree/master/Drivers/CMSIS/docs/SVD/html
+
 
 # Check the whole book: 
 
