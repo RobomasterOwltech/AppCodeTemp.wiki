@@ -32,6 +32,8 @@ https://arm-software.github.io/CMSIS_5/SVD/html/svd_SVDConv_pg.html
 
 Probable link to stm32 f3 https://github.com/STMicroelectronics/STM32CubeF3/tree/master/Drivers/CMSIS/docs/SVD/html
 
+# TODO:
+Check how to use _configASSERT_
 
 # Check the whole book: 
 
