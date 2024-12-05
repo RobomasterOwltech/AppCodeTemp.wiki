@@ -1,5 +1,6 @@
-# Courses you can make:
-https://learning.oreilly.com/course/practical-c/10000DIVC2022144/
+# Courses you can take:
+O'Reilly **Crash course on Embedded C Programming** https://learning.oreilly.com/course/crash-course-on/9781836208099/
+O'Reillu **Practical C++** https://learning.oreilly.com/course/practical-c/10000DIVC2022144/
 
 # Bitwise operators
 
