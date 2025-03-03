@@ -4,6 +4,8 @@
 * Make uses the `Makefile` config to compile code.
 ![meme8_No-compilation](https://github.com/user-attachments/assets/387df25e-1260-47b0-bb37-abf806b8daf6)
 
+How compilation works in Linux systems: https://learning.oreilly.com/library/view/how-linux-works/9781098128913/c16.xhtml#h1-500402c16-0002
+
 ***
 
 ## Compilation process
